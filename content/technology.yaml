@@ -1,27 +1,39 @@
 ---
-- Languages:
-    - Python
-    - Javascript
-    - Rust
-    - Elm
-    - Haskell
-- Frontend:
-    - Vue.js
-    - Angular
-    - React
-    - Android
-    - Flutter
-- Backend: 
-    - Django
-    - Symfony
-    - Drupal
-    - WordPress
-- DevOps:
-    - AWS
-    - Ansible
-    - Docker
-    - Kubernetes
-    - Vagrant
-- Big Data:
-    - Hadoop
-    - Spark
+- 
+    name: "Languages"
+    terms:
+        - Python
+        - Typescript
+        - ES6
+        - Rust
+- 
+    name: "Frontend"
+    terms:
+        - Vue.js
+        - Angular
+        - React
+        - Android
+        - Flutter
+- 
+    name: "Backend"
+    terms:
+        - Django
+        - Flask
+        - NodeJS
+        - Express
+        - Hapi
+- 
+    name: "Databases"
+    terms:
+        - MySQL
+        - Postgres
+        - MongoDB        
+- 
+    name: "DevOps"
+    terms:
+        - AWS
+        - Ansible
+        - Docker
+        - Kubernetes
+        - Vagrant
+        - Helm

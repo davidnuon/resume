@@ -1,9 +1,12 @@
 ---
-name: CritiqueIt, Inc
+name: CritiqueIt, Inc.
 position: Software Engineer
 locaiton: Long Beach, CA
-start: November 2015
-end: July 2018
+start: 2015-11-01
+end: 2018-07-01
 description:
-  - Lead development of implementing models used for large image display.
-  - Trained developers on writing software for service oriented architecture.
+  - Lead devepment of collaboration tool with realtime interaction
+  - Deployed service for annotating gigabit scale images
+  - Trained developers on writing software for service oriented architecture
+  - Handled security audits and relationship as a vendor
+  - Prepared documentation and reports to company aquisition

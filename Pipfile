@@ -8,6 +8,7 @@ jinja2 = "*"
 weasyprint = "*"
 jinja2-simple-tags = "*"
 pyyaml = "*"
+flask = "*"
 
 [dev-packages]
 

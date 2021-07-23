@@ -1,0 +1,83 @@
+@page {
+    size: Letter;
+    margin: 0;
+}
+
+@media print {
+    html, body {
+        width: 8.5in; 
+        height: 11in;
+    }
+
+    html {
+        padding:0;
+        margin:0;
+    }
+
+    body {
+        margin: .25in;
+        background: #fff;
+        font-family: sans-serif;
+        font-size:10pt;
+    }
+}
+
+h1, h2, h3 {
+    color: #aa0000;
+}
+
+h1, h3, h4 {
+    margin: 0;
+    padding: 0;
+}
+
+.skill-section {
+    margin:0;
+    padding:0;
+
+    width: 8in;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    
+    height: .6in;
+}
+.skill-section span {
+    font-weight: bold;
+}
+
+.skill-section span::after {
+    content: ': ';
+}
+
+.skill-section > li {
+    margin:0; 
+    display: inline-block;
+    padding:0;
+    width: 50%;
+    float:left;
+}
+
+.skill-section li ul {
+    margin:0; 
+    display: inline;
+    padding:0;			
+}
+
+.skill-section li ul li {
+    display: inline;
+    margin:0; 
+    padding:0;
+}
+
+.skill-section li ul li:after {
+    content: ',';
+}
+
+.skill-section li ul li:last-child::after {
+    content: '';
+}
+
+#experience li {
+    max-width: 8in;
+}

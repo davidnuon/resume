@@ -1,0 +1,14 @@
+---
+name: 2U, Inc.
+position: Software Engineer III
+locaiton: Long Beach, CA
+start: 2018-07-01
+end: Present
+description:
+  - Implemented GraphQL gateway used across different services within our product
+  - Lead inegration of existing services to GraphQL data graph
+  - Deployed instrumentation for services to perform actionable metrics
+  - Ported services from EC2 deployments to Kubernetes for safer deployments
+  - Lead consolidation efforts to reduce cloud infrastructure spend without reduced functionality
+  - Wrote tools for engineers to boostrap development environments to be immediately productive
+  - Handled cloud infrastructure for acquired company

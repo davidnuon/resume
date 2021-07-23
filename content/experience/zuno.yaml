@@ -1,11 +1,12 @@
 ---
 name: Zuno Studios
-position: Develoepr
+position: Senior Web Developer
 locaiton: Signal Hill, CA
-start: March 2014
-end: November 2015
+start: 2014-03-01
+end: 2015-11-01
 description:
   - Implemented git workflow and trained developers to use source control.
   - Leveraged Vagrant to encapsulate Linux environments to ensure consistency for other developers at the company.
-  - Ported iOS apps to Android.
-  - Worked on web application to generate documents for health insurance brokers.
+  - Ported iOS app to Android 
+  - Migrated jQuery UI application to AngularJS.
+  - Implemented artifact management for Joomla CMS.

@@ -2,9 +2,10 @@
 name: Forty-Niner Shops, Inc.
 position: Web Specialist
 locaiton: Long Beach, CA
-start: February 2012
-end: March 2014
+start: 2012-02-01
+end: 2014-03-01
 description:
-  - Creating systems to manage many documents and working in ASP 2.0.
+  - Wrote systems to interface with existing ASP 2.0 e-commerce application
+  - Implemented automation for processes to reduce errors and improve delivery time
   - Implemented self-updating web based documentation system for ASP 2.0 applications
-  - Implemented image resources management in conjunction with OpenCV to catalog images into categories such as color and natural objects in images.
+  - Implemented asset management system for product images
