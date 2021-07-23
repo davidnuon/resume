@@ -3,3 +3,5 @@ env = Environment(
     loader=PackageLoader("templates", "default"),
     autoescape=select_autoescape()
 )
+t = env.get_template('index.html')
+print(t.render())
