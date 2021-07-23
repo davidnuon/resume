@@ -6,6 +6,8 @@ name = "pypi"
 [packages]
 jinja2 = "*"
 weasyprint = "*"
+jinja2-simple-tags = "*"
+pyyaml = "*"
 
 [dev-packages]
 

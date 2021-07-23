@@ -1,26 +1,27 @@
-- Languages: 
+---
+- Languages:
     - Python
     - Javascript
     - Rust
     - Elm
     - Haskell
-- Frontend: 
+- Frontend:
     - Vue.js
     - Angular
     - React
     - Android
     - Flutter
 - Backend: 
-    Django
+    - Django
     - Symfony
     - Drupal
     - WordPress
-- DevOps: 
+- DevOps:
     - AWS
     - Ansible
     - Docker
     - Kubernetes
     - Vagrant
-- Big Data: 
+- Big Data:
     - Hadoop
     - Spark
