@@ -1,9 +1,3 @@
----
-name: David Nuon
-email: david@davidnuon.com
-website: davidnuon.com
----
-
 david@davidnuon.com
 562.446.7152
 github.com/davidnuon
