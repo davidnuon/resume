@@ -17,9 +17,9 @@
   personal-info-position: center,
   color-enabled: false,
   text-color: "#000080",
-  font: "Helvetica Neue",
+  font: "Noto Sans",
   paper: "us-letter",
-  author-font-size: 20pt,
+  author-font-size: 16pt,
   font-size: 10pt,
   lang: "en",
 )
@@ -74,11 +74,11 @@ Senior software engineer with extensive experience in full stack web development
 
 == Technical Skills
 - Languages and Frameworks: NodeJS, Express, HapiJS, TypeScript, React, Swagger, Python
-- Infrastructure and Devops: AWS, Docker, Kubernetes, ArgoCD, Jenkins, Postgres, Redis. MySQL, Severless, Nix
+- Infrastructure and Devops: AWS, Docker, Kubernetes, ArgoCD, Jenkins, Postgres, Redis, MySQL, Severless, Nix
 
 == Community Organization
-	- codeandcoffee.dev -- Weekly gathering of software engineers in Southern California
-	- Socal Nix Users Group -- User group focused on software packaging and software reprodcibility
+	- Head Organizer, codeandcoffee.dev -- Weekly gathering of software engineers in Southern California
+	- Co-Organizer, Socal Nix Users Group -- User group focused on software packaging and software reprodcibility
 
 == Education
 California State University, Long Beach, Bachelor of Computer Science \
