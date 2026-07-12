@@ -1,11 +1,7 @@
-
 #import "@preview/ats-friendly-resume:0.1.1": *
 
-// Your personal information replace mine with yours (pls don't steal my identity)
 #let name = "David Nuon"
 #let location = "Long Beach, CA"
-// #let email = "example@gmail.com"
-// #let phone = "012345672"
 #let linkedin = "linkedin.com/in/davidnuon"
 #let github = "github.com/davidnuon"
 #let portfolio = "www.davidnuon.com"
@@ -13,18 +9,11 @@
 #show: resume.with(
   author: name,
   author-position: center,
-  // Personal information
-  // Below these lines are optional
-  // Feel free to comment out and remove them
   location: location,
-  // email: email,
-  // phone: phone,
   linkedin: linkedin,
   github: github,
   portfolio: portfolio,
   personal-info-position: center,
-  // Document formatting and values
-  // These are already defined by default, feel free to omit or edit them
   color-enabled: false,
   text-color: "#000080",
   font: "New Computer Modern",
@@ -34,10 +23,10 @@
   lang: "en",
 )
 
-== Experience
+== Executive Summary
+Senior software engineer with extensive experience in full stack web development, building robust backend APIs, and delivering frontend web applications. Proven track record in the modernization of legacy systems and updating infrastructure, tooling, and reliability to support live, real-time services.
 
-// Experience section
-// tech-used is optional so feel free to omit it.
+== Experience
 
 #work(
   company: "2U, Inc.",
@@ -45,66 +34,53 @@
   dates: dates-util(start-date: "June 2018", end-date: "Present"),
   location: "Remote",
 )
-==== Lead Data Capture
-- Designed and maintained full-stack web applications using React and Hono, serving internal and external clients.
-- Built and integrated REST/GraphQL APIs for cross-service communication, improving data reliability and developer productivity.
-- Reduced API response times by 40% through query optimization and edge caching with Bun.
-- Collaborated with product and design teams to deliver responsive dashboards and analytics tools for customer operations.
+==== Content Tools
+- Led the modernization of legacy systems by refactoring legacy Ruby and PHP services into scalable NodeJs applications.
+- Integrated CI tools for use across different institutions to update and improve tooling and reliability.
+
 ==== Data Infrastructure
-- Designed and maintained full-stack web applications using React and Hono, serving internal and external clients.
-- Built and integrated REST/GraphQL APIs for cross-service communication, improving data reliability and developer productivity.
-==== LMS Content Tools 
-- Reduced API response times by 40% through query optimization and edge caching with Bun.
-- Collaborated with product and design teams to deliver responsive dashboards and analytics tools for customer operations.
+- Architected Backend APIs and services supporting web applications using GraphQL to facilitate efficient cross-team development.
+- Updated and improved infrastructure by monitoring and optimizing resource usage during Kubernetes, AWS, and Docker migrations in high-availability environments.
+
+==== Lead Data Capture
+- Engineered frontend web applications by improving the UI for CMS form tools, facilitating faster internal delivery.
+- Maintained and optimized third-party modern JavaScript libraries across multiple university client sites.
+- Led CI migration to improve deployment reliability and spearhead accessibility (a11y) tooling initiatives.
 
 #work(
-  company: "CritiqueIt, inc",
+  company: "CritiqueIt, Inc.",
   role: "Software Engineer",
-  dates: dates-util(start-date: "Sep 2015", end-date: "Aug 2021"),
-  tech-used: "React | TypeScript | Node.js",
+  dates: dates-util(start-date: "November 2015", end-date: "July 2018"),
   location: "Long Beach, CA",
 )
-- Led migration from legacy systems to a modern TypeScript/Node.js backend, enabling quicker feature delivery and improved maintainability.
-- Developed monitoring and telemetry tooling to surface application health and performance metrics in real time.
-- Implemented CI/CD pipelines using GitHub Actions and Docker, reducing deployment time and rollback incidents.
-- Mentored junior engineers and established code review and testing best practices across the engineering team.
+- Developed a full stack, real-time collaborative application compatible with multiple media types and implemented models for large image display.
+- Collaborated cross-functionally to train developers on service-oriented architecture, championing code ownership and the delivery of maintainable, tested code.
+- Controlled infrastructure costs for application and office operations, ultimately facilitating a successful exit for the startup.
 
 #work(
   company: "Zuno Studios",
   role: "Developer",
-  dates: dates-util(start-date: "Sep 2012", end-date: "Sept 2015"),
-  tech-used: "React | TypeScript | Node.js",
-  location: "Long Beach, CA",
+  dates: dates-util(start-date: "March 2014", end-date: "November 2015"),
+  location: "Signal Hill, CA",
 )
-- Led migration from legacy systems to a modern TypeScript/Node.js backend, enabling quicker feature delivery and improved maintainability.
-- Developed monitoring and telemetry tooling to surface application health and performance metrics in real time.
-- Implemented CI/CD pipelines using GitHub Actions and Docker, reducing deployment time and rollback incidents.
-- Mentored junior engineers and established code review and testing best practices across the engineering team.
+- Introduced and managed GitHub source control workflows and trained developers to improve team collaboration.
+- Leveraged Vagrant to encapsulate Linux environments, ensuring consistent developer experiences.
+- Developed custom CMS plugins for different data models and built web applications to generate documents for health insurance brokers.
 
 #work(
   company: "Forty-Niner Shops",
   role: "Web Developer",
-  dates: dates-util(start-date: "Sep 2011", end-date: "Sept 2012"),
-  tech-used: "React | TypeScript | Node.js",
+  dates: dates-util(start-date: "2011", end-date: "2014"), // Dates estimated from general timeline
   location: "Long Beach, CA",
 )
-- Led migration from legacy systems to a modern TypeScript/Node.js backend, enabling quicker feature delivery and improved maintainability.
-- Developed monitoring and telemetry tooling to surface application health and performance metrics in real time.
-- Implemented CI/CD pipelines using GitHub Actions and Docker, reducing deployment time and rollback incidents.
-- Mentored junior engineers and established code review and testing best practices across the engineering team.
-
-== Technical Skills
-- *Programming Languages*: TypeScript, JavaScript, Go, Bash, HTML, CSS
-- *Web Technologies*: React, Next.js, Sveltekit, Node.js, Express, Bun, Hono
-- *DevOps & Tools*: Postman, Docker, Git, Github Actions
-
+- Drove the modernization of legacy systems by porting legacy ASP.NET services to modern WordPress CMS tooling.
+- Wrote tools and automation to facilitate robust ecommerce operations.
 
 == Education
+California State University, Long Beach, BS Computer Science\
+2011 -- 2015 
 
-#edu(
-  institution: "California State Univeristy, Long Beach",
-  location: "Long Beach, CA",
-  degree: "Bachelor of Science in Computer Science",
-  dates: dates-util(start-date: "Sep 2011", end-date: "Jul 2015"),
-)
-
+== Technical Skills
+- Languages & Frameworks: NodeJs, JavaScript, React, Python, Vue.js, Angular, Rust, Haskell, Elm
+- Backend & APIs: Django, Symfony, Drupal, WordPress
+- Infrastructure & Live Operations: AWS, Docker, GitHub, Kubernetes, Ansible, Vagrant, Hadoop, Spark
