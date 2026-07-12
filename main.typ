@@ -35,11 +35,10 @@ Senior software engineer with extensive experience in full stack web development
   dates: dates-util(start-date: "June 2018", end-date: "Present"),
   location: "Remote",
 )
-- Designed content editors and interactive form-building tools in React, for both students, university instructors and internal WebOps teams.
+- Developed content editors and interactive form-building tools in React, for both students, university instructors and internal WebOps teams.
 - Profiled and optimized Javascript widget to reduce load time by 60%, leading to more student leads.
 - Built a federated data platform in GraphQL to facilitate cross-team development and maintaining a shared enterprise data model.
-- Led the modernization of legacy Ruby and PHP services into maintainable NodeJS services.
-- Created and communicated deployment processes to improve release experience and reliability.
+- Led the modernization of legacy Ruby and PHP services into NodeJS services, lowering operating and maintenance costs.
 - Migrated infrastructure from bare EC2 instances to Kubernetes, improving deployment reliability and cost efficiency.
 
 #work(
@@ -48,8 +47,8 @@ Senior software engineer with extensive experience in full stack web development
   dates: dates-util(start-date: "November 2015", end-date: "July 2018"),
   location: "Long Beach, CA",
 )
-- Led the design and development of a Django-based, real-time collaborative platform supporting diverse media types, including video and gigabit images.
-- Collaborated cross-functionally to train developers on service-oriented architecture, championing code ownership and the delivery of maintainable, tested code.
+- Led the design and development of a real-time, collaborative annotation platform supporting diverse media types, including video and gigabit images.
+- Mentored junior developers on service-oriented architecture, leading code ownership and the delivery of maintainable, tested code.
 - Drove the startup toward a successful exit by strictly managing and optimizing application infrastructure costs.
 
 #work(
@@ -73,13 +72,12 @@ Senior software engineer with extensive experience in full stack web development
 
 
 == Technical Skills
-- Languages and Frameworks: NodeJS, Express, HapiJS, TypeScript, React, Swagger, Python
+- Languages and Frameworks: NodeJS, Express, HapiJS, TypeScript, React, Swagger, Apollo GraphQL, socket.io
 - Infrastructure and Devops: AWS, Docker, Kubernetes, ArgoCD, Jenkins, Postgres, Redis, MySQL, Severless, Nix
 
 == Community Organization
-	- Head Organizer, codeandcoffee.dev -- Weekly gathering of software engineers in Southern California
-	- Co-Organizer, Socal Nix Users Group -- User group focused on software packaging and software reprodcibility
-
+Head Organizer, _codeandcoffee.dev_ -- Weekly gathering of software engineers in Southern California\
+Co-Organizer, _SoCal Nix Users Group_ -- User group focused on software packaging and software reproducibility
 == Education
 California State University, Long Beach, Bachelor of Computer Science \
 2011 -- 2015 
