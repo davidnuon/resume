@@ -16,7 +16,7 @@
   personal-info-position: center,
   color-enabled: false,
   text-color: "#000080",
-  font: "New Computer Modern",
+  font: "Helvetica Neue",
   paper: "us-letter",
   author-font-size: 20pt,
   font-size: 10pt,
@@ -34,18 +34,12 @@ Senior software engineer with extensive experience in full stack web development
   dates: dates-util(start-date: "June 2018", end-date: "Present"),
   location: "Remote",
 )
-==== Content Tools
-- Led the modernization of legacy systems by refactoring legacy Ruby and PHP services into scalable NodeJs applications.
-- Integrated CI tools for use across different institutions to update and improve tooling and reliability.
-
-==== Data Infrastructure
-- Architected Backend APIs and services supporting web applications using GraphQL to facilitate efficient cross-team development.
-- Updated and improved infrastructure by monitoring and optimizing resource usage during Kubernetes, AWS, and Docker migrations in high-availability environments.
-
-==== Lead Data Capture
-- Engineered frontend web applications by improving the UI for CMS form tools, facilitating faster internal delivery.
-- Maintained and optimized third-party modern JavaScript libraries across multiple university client sites.
-- Led CI migration to improve deployment reliability and spearhead accessibility (a11y) tooling initiatives.
+- Engineere content editors and interactive form-building tools in React, for both students, university instructors and internal WebOps teams.
+- Profiled and optimized public facing Javascript widget to reduce load time by 60%, leading to more leads.
+- Built federated data platform in GraphQL to facilitate cross-team development and maintaining a shared data model.
+- Migrated infrastructure from bare EC2 instances to Kubernetes, improving deployment reliability and cost efficiency.
+- Led the modernization of legacy Ruby and PHP services into maintainable NodeJS services.
+- Created deployment processes and trained fellow engineers to improve release experience and reliability.
 
 #work(
   company: "CritiqueIt, Inc.",
@@ -53,9 +47,9 @@ Senior software engineer with extensive experience in full stack web development
   dates: dates-util(start-date: "November 2015", end-date: "July 2018"),
   location: "Long Beach, CA",
 )
-- Developed a full stack, real-time collaborative application compatible with multiple media types and implemented models for large image display.
+- Contributed to the design and development of a Django-based, real-time collaborative platform supporting diverse media types, including video and gigabit images.
 - Collaborated cross-functionally to train developers on service-oriented architecture, championing code ownership and the delivery of maintainable, tested code.
-- Controlled infrastructure costs for application and office operations, ultimately facilitating a successful exit for the startup.
+- Drove the startup toward a successful exit by strictly managing and optimizing application infrastructure costs.
 
 #work(
   company: "Zuno Studios",
@@ -63,24 +57,30 @@ Senior software engineer with extensive experience in full stack web development
   dates: dates-util(start-date: "March 2014", end-date: "November 2015"),
   location: "Signal Hill, CA",
 )
-- Introduced and managed GitHub source control workflows and trained developers to improve team collaboration.
-- Leveraged Vagrant to encapsulate Linux environments, ensuring consistent developer experiences.
-- Developed custom CMS plugins for different data models and built web applications to generate documents for health insurance brokers.
+- Introduced and managed Git-based workflows and trained staff to improve team collaboration between design and implementation stages.
+- Created development environment provisioning tool to ensure consistent plaform for development and testing.
+- Developed custom CMS plugins for different data models and built web applications to generate individualized for health insurance brokers.
 
 #work(
   company: "Forty-Niner Shops",
   role: "Web Developer",
-  dates: dates-util(start-date: "2011", end-date: "2014"), // Dates estimated from general timeline
+  dates: dates-util(start-date: "2012", end-date: "2014"), 
   location: "Long Beach, CA",
 )
-- Drove the modernization of legacy systems by porting legacy ASP.NET services to modern WordPress CMS tooling.
-- Wrote tools and automation to facilitate robust ecommerce operations.
+- Upgraded legacy systems by porting legacy ASP.NET services to WordPress for content managment, to streamline marketing campaigns.
+- Automated legacy processes to improve e-commerce inventory timelines and eliminated manual updating.
+
+
+== Technical Skills
+- Languages & Frameworks: NodeJS, TypeScript, React, Python, Rust, Django, Drupal, WordPress
+- Infrastructure & Live Operations: AWS, Docker, Kubernetes, ArgoCD, Nix
+
+== Community Organization
+- Organizer
+	- codeandcoffee.dev -- Weekly gathering of software engineers in Southern California
+	- Socal Nix Users Group -- User group focused on software packaging and software reprodcibility
 
 == Education
 California State University, Long Beach, BS Computer Science\
 2011 -- 2015 
 
-== Technical Skills
-- Languages & Frameworks: NodeJs, JavaScript, React, Python, Vue.js, Angular, Rust, Haskell, Elm
-- Backend & APIs: Django, Symfony, Drupal, WordPress
-- Infrastructure & Live Operations: AWS, Docker, GitHub, Kubernetes, Ansible, Vagrant, Hadoop, Spark
