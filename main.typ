@@ -2,17 +2,18 @@
 
 #let name = "David Nuon"
 #let location = "Long Beach, CA"
-#let linkedin = "linkedin.com/in/davidnuon"
 #let github = "github.com/davidnuon"
 #let portfolio = "www.davidnuon.com"
+#let email = "david@davidnuon.com"
+#let linkedin  = "www.linkedin.com/in/davidnuon/"
 
 #show: resume.with(
   author: name,
   author-position: center,
   location: location,
   linkedin: linkedin,
+  email: email,
   github: github,
-  portfolio: portfolio,
   personal-info-position: center,
   color-enabled: false,
   text-color: "#000080",
@@ -34,12 +35,12 @@ Senior software engineer with extensive experience in full stack web development
   dates: dates-util(start-date: "June 2018", end-date: "Present"),
   location: "Remote",
 )
-- Engineere content editors and interactive form-building tools in React, for both students, university instructors and internal WebOps teams.
-- Profiled and optimized public facing Javascript widget to reduce load time by 60%, leading to more leads.
-- Built federated data platform in GraphQL to facilitate cross-team development and maintaining a shared data model.
-- Migrated infrastructure from bare EC2 instances to Kubernetes, improving deployment reliability and cost efficiency.
+- Designed content editors and interactive form-building tools in React, for both students, university instructors and internal WebOps teams.
+- Profiled and optimized Javascript widget to reduce load time by 60%, leading to more student leads.
+- Built a federated data platform in GraphQL to facilitate cross-team development and maintaining a shared enterprise data model.
 - Led the modernization of legacy Ruby and PHP services into maintainable NodeJS services.
-- Created deployment processes and trained fellow engineers to improve release experience and reliability.
+- Created and communicated deployment processes to improve release experience and reliability.
+- Migrated infrastructure from bare EC2 instances to Kubernetes, improving deployment reliability and cost efficiency.
 
 #work(
   company: "CritiqueIt, Inc.",
@@ -47,14 +48,14 @@ Senior software engineer with extensive experience in full stack web development
   dates: dates-util(start-date: "November 2015", end-date: "July 2018"),
   location: "Long Beach, CA",
 )
-- Contributed to the design and development of a Django-based, real-time collaborative platform supporting diverse media types, including video and gigabit images.
+- Led the design and development of a Django-based, real-time collaborative platform supporting diverse media types, including video and gigabit images.
 - Collaborated cross-functionally to train developers on service-oriented architecture, championing code ownership and the delivery of maintainable, tested code.
 - Drove the startup toward a successful exit by strictly managing and optimizing application infrastructure costs.
 
 #work(
   company: "Zuno Studios",
   role: "Developer",
-  dates: dates-util(start-date: "March 2014", end-date: "November 2015"),
+  dates: dates-util(start-date: "September 2013", end-date: "October 2015"),
   location: "Signal Hill, CA",
 )
 - Introduced and managed Git-based workflows and trained staff to improve team collaboration between design and implementation stages.
@@ -64,7 +65,7 @@ Senior software engineer with extensive experience in full stack web development
 #work(
   company: "Forty-Niner Shops",
   role: "Web Developer",
-  dates: dates-util(start-date: "2012", end-date: "2014"), 
+  dates: dates-util(start-date: "February 2012", end-date: "February 2014"), 
   location: "Long Beach, CA",
 )
 - Upgraded legacy systems by porting legacy ASP.NET services to WordPress for content managment, to streamline marketing campaigns.
@@ -72,15 +73,14 @@ Senior software engineer with extensive experience in full stack web development
 
 
 == Technical Skills
-- Languages & Frameworks: NodeJS, TypeScript, React, Python, Rust, Django, Drupal, WordPress
-- Infrastructure & Live Operations: AWS, Docker, Kubernetes, ArgoCD, Nix
+- Languages and Frameworks: NodeJS, Express, HapiJS, TypeScript, React, Swagger, Python
+- Infrastructure and Devops: AWS, Docker, Kubernetes, ArgoCD, Jenkins, Postgres, Redis. MySQL, Severless, Nix
 
 == Community Organization
-- Organizer
 	- codeandcoffee.dev -- Weekly gathering of software engineers in Southern California
 	- Socal Nix Users Group -- User group focused on software packaging and software reprodcibility
 
 == Education
-California State University, Long Beach, BS Computer Science\
+California State University, Long Beach, Bachelor of Computer Science \
 2011 -- 2015 
 
