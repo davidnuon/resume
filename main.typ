@@ -34,11 +34,6 @@
   lang: "en",
 )
 
-== Technical Skills
-- *Programming Languages*: TypeScript, JavaScript, Go, Bash, HTML, CSS
-- *Web Technologies*: React, Next.js, Sveltekit, Node.js, Express, Bun, Hono
-- *DevOps & Tools*: Postman, Docker, Git, Github Actions
-
 == Experience
 
 // Experience section
@@ -98,6 +93,11 @@
 - Implemented CI/CD pipelines using GitHub Actions and Docker, reducing deployment time and rollback incidents.
 - Mentored junior engineers and established code review and testing best practices across the engineering team.
 
+== Technical Skills
+- *Programming Languages*: TypeScript, JavaScript, Go, Bash, HTML, CSS
+- *Web Technologies*: React, Next.js, Sveltekit, Node.js, Express, Bun, Hono
+- *DevOps & Tools*: Postman, Docker, Git, Github Actions
+
 
 == Education
 
@@ -107,3 +107,4 @@
   degree: "Bachelor of Science in Computer Science",
   dates: dates-util(start-date: "Sep 2011", end-date: "Jul 2015"),
 )
+
