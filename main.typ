@@ -58,7 +58,7 @@ Senior software engineer with extensive experience in full stack web development
   location: "Signal Hill, CA",
 )
 - Introduced and managed Git-based workflows and trained staff to improve team collaboration between design and implementation stages.
-- Created development environment provisioning tool to ensure consistent plaform for development and testing.
+- Created development environment provisioning tool to ensure consistent platform for development and testing.
 - Developed custom CMS plugins for different data models and built web applications to generate individualized for health insurance brokers.
 
 #work(
@@ -67,13 +67,13 @@ Senior software engineer with extensive experience in full stack web development
   dates: dates-util(start-date: "February 2012", end-date: "February 2014"), 
   location: "Long Beach, CA",
 )
-- Upgraded legacy systems by porting legacy ASP.NET services to WordPress for content managment, to streamline marketing campaigns.
+- Upgraded legacy systems by porting legacy ASP.NET services to WordPress for content management, to streamline marketing campaigns.
 - Automated legacy processes to improve e-commerce inventory timelines and eliminated manual updating.
 
 
 == Technical Skills
 - Languages and Frameworks: NodeJS, Express, HapiJS, TypeScript, React, Swagger, Apollo GraphQL, socket.io
-- Infrastructure and Devops: AWS, Docker, Kubernetes, ArgoCD, Jenkins, Postgres, Redis, MySQL, Severless, Nix
+- Infrastructure and Devops: AWS, Docker, Kubernetes, ArgoCD, Jenkins, Postgres, Redis, MySQL, Serverless, Nix
 
 == Community Organization
 Head Organizer, _codeandcoffee.dev_ -- Weekly gathering of software engineers in Southern California\
