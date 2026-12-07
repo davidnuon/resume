@@ -22,7 +22,7 @@
           buildInputs = with pkgs; [
             typst
             typos
-            python314Packages.pdftotext
+            poppler-utils
           ];
         };
       }
